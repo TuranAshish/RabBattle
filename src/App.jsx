@@ -60,7 +60,7 @@ export default function App() {
     <main className="app">
       <section className="hero">
         <p className="tag">RapStone Playlist Edition</p>
-        <h1 color="red">Desi Rap Playlists</h1>
+        <h1 className="mainTitle">Desi Rap Playlists</h1>
         <p>
           Haryanvi, Punjabi, Hindi and global rap playlists in a modern stone
           light music website.

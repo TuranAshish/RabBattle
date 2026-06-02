@@ -151,6 +151,27 @@ iframe {
   margin-bottom: 8px;
 }
 
+.mainTitle {
+  font-size: clamp(2.8rem, 7vw, 6rem);
+  font-weight: 900;
+  letter-spacing: -0.08em;
+  margin: 12px 0;
+
+  background: linear-gradient(
+    135deg,
+    #ff6b00,
+    #ffb703,
+    #e63946,
+    #8b5cf6
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  text-shadow: 0 12px 35px rgba(255, 107, 0, 0.25);
+}
+
 @media (max-width: 900px) {
   .playlistGrid {
     grid-template-columns: repeat(2, 1fr);
