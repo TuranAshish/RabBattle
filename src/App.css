@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(174, 67, 47, 0.35), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(214, 163, 94, 0.35), transparent 30%),
+    linear-gradient(135deg, #fff7ed, #e2cdb7);
+  color: #241612;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 28px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.hero,
+.playerBox,
+.playlistCard {
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(80, 40, 20, 0.15);
+  backdrop-filter: blur(22px);
+  box-shadow: 0 25px 70px rgba(80, 40, 20, 0.18);
+}
+
+.hero {
+  border-radius: 34px;
+  padding: 42px;
+  margin-bottom: 24px;
+}
+
+.tag,
+.smallText {
+  color: #9b2f24;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 8vw, 6rem);
+  margin: 0;
+  letter-spacing: -0.08em;
+  line-height: 0.92;
+}
+
+.hero p,
+.playerBox p,
+.playlistCard p {
+  color: #745447;
+  font-size: 1rem;
+}
+
+.heroButtons {
+  margin-top: 22px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.heroButtons button,
+.filters button {
+  padding: 13px 18px;
+  border-radius: 999px;
+  background: #8e2d24;
+  color: white;
+  font-weight: 850;
+}
+
+.playerBox {
+  border-radius: 30px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.playerHeader {
+  margin-bottom: 16px;
+}
+
+.playerBox h2 {
+  margin: 4px 0;
+  font-size: 2rem;
+  letter-spacing: -0.04em;
+}
+
+iframe {
+  border-radius: 22px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.filters button {
+  background: rgba(255, 255, 255, 0.65);
+  color: #6b3b30;
+  border: 1px solid rgba(80, 40, 20, 0.12);
+}
+
+.filters .active {
+  background: #8e2d24;
+  color: white;
+}
+
+.playlistGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.playlistCard {
+  border-radius: 24px;
+  padding: 22px;
+  text-align: left;
+  color: #241612;
+  transition: 0.2s ease;
+}
+
+.playlistCard:hover,
+.playlistCard.selected {
+  transform: translateY(-4px);
+  border-color: rgba(142, 45, 36, 0.35);
+  box-shadow: 0 25px 60px rgba(80, 40, 20, 0.22);
+}
+
+.playlistCard span {
+  display: inline-block;
+  margin-bottom: 18px;
+  background: rgba(142, 45, 36, 0.1);
+  color: #8e2d24;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 0.8rem;
+}
+
+.playlistCard strong {
+  display: block;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+  .playlistGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .app {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 580px) {
+  .playlistGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 26px;
+  }
+
+  iframe {
+    height: 430px;
+  }
+}
